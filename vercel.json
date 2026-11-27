@@ -1,0 +1,220 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/category/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-choose-an-ssd-for-laptop-vs-desktop/:path*",
+      "destination": "/posts/how-to-choose-the-right-ssd-for-your-system/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-choose-an-ssd-for-laptop-vs-desktop",
+      "destination": "/posts/how-to-choose-the-right-ssd-for-your-system/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-cooling-still-matters-in-2026/:path*",
+      "destination": "/posts/why-case-airflow-matters-more-than-people-think/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-cooling-still-matters-in-2026",
+      "destination": "/posts/why-case-airflow-matters-more-than-people-think/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-reduce-pc-noise-without-sacrificing-cooling/:path*",
+      "destination": "/posts/how-to-build-a-silent-pc/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-reduce-pc-noise-without-sacrificing-cooling",
+      "destination": "/posts/how-to-build-a-silent-pc/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/windows-11-setup-tips-that-make-a-pc-feel-faster/:path*",
+      "destination": "/posts/how-to-speed-up-a-slow-windows-11-pc-in-under-30-minutes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/windows-11-setup-tips-that-make-a-pc-feel-faster",
+      "destination": "/posts/how-to-speed-up-a-slow-windows-11-pc-in-under-30-minutes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-clean-your-pc-case-ventilation/:path*",
+      "destination": "/posts/how-to-clean-a-pc-without-damaging-components/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-clean-your-pc-case-ventilation",
+      "destination": "/posts/how-to-clean-a-pc-without-damaging-components/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-debug-a-pc-that-randomly-reboots/:path*",
+      "destination": "/posts/how-to-diagnose-a-random-reboot/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-debug-a-pc-that-randomly-reboots",
+      "destination": "/posts/how-to-diagnose-a-random-reboot/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ssd-vs-hdd-boot-speed/:path*",
+      "destination": "/posts/ssd-vs-hdd-which-should-you-buy-in-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ssd-vs-hdd-boot-speed",
+      "destination": "/posts/ssd-vs-hdd-which-should-you-buy-in-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-build-a-quiet-gaming-rig/:path*",
+      "destination": "/posts/how-to-build-a-silent-pc/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-build-a-quiet-gaming-rig",
+      "destination": "/posts/how-to-build-a-silent-pc/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-your-pc-feels-slow-even-with-a-fast-cpu/:path*",
+      "destination": "/posts/why-your-pc-feels-slow-even-when-it-has-good-specs/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-your-pc-feels-slow-even-with-a-fast-cpu",
+      "destination": "/posts/why-your-pc-feels-slow-even-when-it-has-good-specs/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-choose-a-monitor-for-gaming-and-work/:path*",
+      "destination": "/posts/best-monitor-for-work-and-gaming/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-choose-a-monitor-for-gaming-and-work",
+      "destination": "/posts/best-monitor-for-work-and-gaming/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/rss.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/rss+xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/atom.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/atom+xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/feed.atom",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/atom+xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/_next/static/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.ico",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://pagead2.googlesyndication.com https://adservice.google.com https://www.googletagservices.com https://tpc.googlesyndication.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googletagmanager.com https://fundingchoicesmessages.google.com https://translate.google.com https://translate.googleapis.com https://www.gstatic.com; frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com https://translate.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com https://translate.googleapis.com; font-src 'self' https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https: http:; connect-src 'self' https://pagead2.googlesyndication.com https://adservice.google.com https://www.google-analytics.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com https://translate.googleapis.com;"
+        }
+      ]
+    }
+  ]
+}
